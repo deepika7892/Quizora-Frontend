@@ -1,0 +1,302 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+/* ===== Common ===== */
+
+.container{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.btn{
+    border:none;
+    padding:14px 24px;
+    border-radius:12px;
+    cursor:pointer;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+    text-decoration:none;
+    display:inline-block;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+input,select{
+    width:100%;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    margin-top:8px;
+    margin-bottom:15px;
+}
+
+/* ===== Home Page ===== */
+
+.home-navbar{
+    background:linear-gradient(135deg,#4C1D95,#7C3AED);
+    color:white;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:36px;
+    font-weight:bold;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:50px;
+    gap:50px;
+}
+
+.hero-left{
+    flex:1;
+}
+
+.hero-left h1{
+    font-size:70px;
+    color:#4C1D95;
+}
+
+.hero-left p{
+    margin-top:20px;
+    font-size:22px;
+}
+
+.hero-right{
+    flex:1;
+}
+
+.hero-right img{
+    width:100%;
+}
+
+.quiz-btn{
+    background:linear-gradient(135deg,#4F46E5,#7C3AED);
+}
+
+.admin-btn{
+    background:linear-gradient(135deg,#059669,#22C55E);
+}
+
+.action-buttons{
+    margin-top:30px;
+    display:flex;
+    gap:20px;
+}
+
+/* ===== Admin ===== */
+
+.admin-navbar{
+    background:linear-gradient(135deg,#059669,#16A34A);
+    color:white;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.admin-layout{
+    display:grid;
+    grid-template-columns:1fr 1.5fr;
+    gap:25px;
+    margin-top:30px;
+}
+
+.add-btn{
+    background:linear-gradient(135deg,#16A34A,#22C55E);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+    background:#16A34A;
+    color:white;
+}
+
+table th,
+table td{
+    padding:12px;
+    border:1px solid #ddd;
+}
+
+.delete-btn{
+    background:#ef4444;
+}
+
+/* ===== Quiz ===== */
+
+.quiz-navbar{
+    background:linear-gradient(135deg,#1D4ED8,#2563EB);
+    color:white;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.question-card{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.question-title{
+    font-size:24px;
+    color:#1D4ED8;
+    margin-bottom:15px;
+}
+
+.option{
+    margin:10px 0;
+}
+
+.submit-btn{
+    background:linear-gradient(135deg,#2563EB,#3B82F6);
+}
+
+/* ===== Result ===== */
+
+.result-navbar{
+    background:linear-gradient(135deg,#6D28D9,#9333EA);
+    color:white;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.result-card{
+    width:700px;
+    margin:40px auto;
+    text-align:center;
+}
+
+.result-card h1{
+    color:#6D28D9;
+    margin-bottom:20px;
+}
+
+.result-table{
+    width:100%;
+    margin-top:20px;
+}
+
+.result-table td{
+    padding:15px;
+}
+
+.retry-btn{
+    background:linear-gradient(135deg,#7C3AED,#A855F7);
+}
+
+.home-btn{
+    background:#2563EB;
+}
+
+.result-actions{
+    margin-top:25px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+label{
+    font-weight:600;
+}
+
+table tr:hover{
+    background:#f8fafc;
+}
+
+.card h2{
+    color:#15803D;
+}
+
+.admin-layout .card{
+    min-height:500px;
+}
+.question-card{
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    margin-top:20px;
+    box-shadow:0 6px 20px rgba(0,0,0,.08);
+}
+
+.question-title{
+    color:#1D4ED8;
+    margin-bottom:15px;
+}
+
+.option{
+    margin:12px 0;
+    font-size:18px;
+}
+
+.option input{
+    width:auto;
+    margin-right:10px;
+}
+
+.submit-btn{
+    background:linear-gradient(
+        135deg,
+        #2563EB,
+        #3B82F6
+    );
+}
+
+.result-table{
+    margin-top:25px;
+    width:100%;
+}
+
+.result-table td{
+    border:1px solid #ddd;
+    padding:15px;
+    font-size:18px;
+}
+
+.result-table tr:nth-child(1){
+    background:#DBEAFE;
+}
+
+.result-table tr:nth-child(2){
+    background:#DCFCE7;
+}
+
+.result-table tr:nth-child(3){
+    background:#FEE2E2;
+}
+
+.result-table tr:nth-child(4){
+    background:#FEF3C7;
+}

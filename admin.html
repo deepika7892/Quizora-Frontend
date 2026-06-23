@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Quizora Admin</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="admin-navbar">
+
+    <div class="logo">
+        📖 QUIZORA
+    </div>
+
+    <div>
+        Home &nbsp;&nbsp;&nbsp;
+        Logout →
+    </div>
+
+</div>
+
+<div class="container">
+
+    <div class="admin-layout">
+
+        <div class="card">
+
+            <h2>➕ ADD NEW QUESTION</h2>
+
+            <br>
+
+            <label>Question</label>
+            <input type="text" id="question" placeholder="Enter question">
+
+            <label>Option A</label>
+            <input type="text" id="optionA" placeholder="Enter option A">
+
+            <label>Option B</label>
+            <input type="text" id="optionB" placeholder="Enter option B">
+
+            <label>Option C</label>
+            <input type="text" id="optionC" placeholder="Enter option C">
+
+            <label>Option D</label>
+            <input type="text" id="optionD" placeholder="Enter option D">
+
+            <label>Correct Answer</label>
+
+            <select id="correctAnswer">
+
+                <option value="">Select Correct Option</option>
+                <option value="A">Option A</option>
+                <option value="B">Option B</option>
+                <option value="C">Option C</option>
+                <option value="D">Option D</option>
+
+            </select>
+
+            <button class="btn add-btn" onclick="addQuestion()">
+
+                ➕ ADD QUESTION
+
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <h2>📋 QUESTION LIST</h2>
+
+            <br>
+
+            <table>
+
+                <thead>
+
+                <tr>
+                    <th>ID</th>
+                    <th>QUESTION</th>
+                    <th>CORRECT ANSWER</th>
+                    <th>ACTION</th>
+                </tr>
+
+                </thead>
+
+                <tbody id="questionTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

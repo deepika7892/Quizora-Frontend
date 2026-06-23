@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Quiz Result</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="result-navbar">
+
+    <div class="logo">
+        📖 QUIZORA
+    </div>
+
+    <div>
+        🏠 Home
+    </div>
+
+</div>
+
+<div class="result-card card">
+
+    <h1>🏆 QUIZ COMPLETED!</h1>
+
+    <p>
+        Congratulations! You have completed the quiz.
+    </p>
+
+    <table class="result-table">
+
+        <tr>
+            <td>Total Questions</td>
+            <td id="totalQuestions"></td>
+        </tr>
+
+        <tr>
+            <td>Correct Answers</td>
+            <td id="correctAnswers"></td>
+        </tr>
+
+        <tr>
+            <td>Wrong Answers</td>
+            <td id="wrongAnswers"></td>
+        </tr>
+
+        <tr>
+            <td>Score</td>
+            <td id="score"></td>
+        </tr>
+
+    </table>
+
+    <div class="result-actions">
+
+        <a href="quiz.html" class="btn retry-btn">
+            🔄 TAKE QUIZ AGAIN
+        </a>
+
+        <a href="index.html" class="btn home-btn">
+            🏠 HOME
+        </a>
+
+    </div>
+
+</div>
+
+<script>
+
+const result =
+JSON.parse(localStorage.getItem("quizResult"));
+
+if(result){
+
+document.getElementById("totalQuestions").innerText =
+result.totalQuestions;
+
+document.getElementById("correctAnswers").innerText =
+result.correctAnswers;
+
+document.getElementById("wrongAnswers").innerText =
+result.wrongAnswers;
+
+document.getElementById("score").innerText =
+result.score + "%";
+
+}
+
+</script>
+
+</body>
+
+</html>
